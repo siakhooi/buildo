@@ -1,5 +1,5 @@
 Name:           siakhooi-buildo
-Version:        0.41.0
+Version:        0.42.0
 Release:        1%{?dist}
 Summary:        powertoys for builder
 
@@ -72,6 +72,11 @@ powertoys for builder
 %{_libdir}/buildo/buildo-docker-build-completion.sh
 
 %changelog
+
+* Sun Nov 29 2026 Siak Hooi <siakhooi@gmail.com> - 0.42.0
+- Feature: git-clone-run
+- Feature: git-local-remote
+- Refactor: completions
 
 * Sun Nov 15 2026 Siak Hooi <siakhooi@gmail.com> - 0.41.0
 - Feature: git-clone
