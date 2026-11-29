@@ -1,3 +1,5 @@
+default:
+  @just --list
 set-version:
 	scripts/set-version.sh
 clean:
