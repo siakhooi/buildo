@@ -5,7 +5,7 @@ usage() {
     echo "Usage: $(basename "$0") [-h] [-i <repo-name>] [-u <repo-name>] [-r remote-name]"
     echo "  -i <repo-name>   Initialize a new local remote repository"
     echo "  -u <repo-name>   Upload the current git repository to the local remote repository"
-    echo "  -r <remote-name> remote name, defaul to origin, use with -u"
+    echo "  -r <remote-name> remote name, default to origin, use with -u"
     echo "  -h               Display this help message"
 }
 action=""
@@ -29,8 +29,8 @@ while getopts "hi:u:r:" arg; do
         repo_name="$OPTARG"
         ;;
     r)
-	remote_name="$OPTARG"
-	;;
+      	remote_name="$OPTARG"
+      	;;
     u)
         if [[ "$action" != "" ]] && [[ "$action" != "upload" ]]; then
             echo "Error: Only one action can be specified at a time."
