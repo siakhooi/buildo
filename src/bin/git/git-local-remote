@@ -11,6 +11,7 @@ usage() {
 action=""
 repo_name=""
 remote_name="origin"
+
 readonly repo_home="${GIT_LOCAL_REMOTE_HOME:-$HOME/.git-local-remote}"
 while getopts "hi:u:r:" arg; do
     case $arg in
@@ -63,9 +64,17 @@ elif [[ "$action" == "upload" ]]; then
         echo "Error: Current directory is not a git repository."
         exit 1
     fi
+    branch_name="$(git branch --show-current)"
+    if [[ -z $branch_name ]]; then
+	    echo "Error: fail to retrieve branch name"
+	    exit 1
+    fi
     echo "Uploading repository '$repo_name' to '$repo_home/$repo_name.git'"
-	  git clone --bare . "$repo_home/$repo_name.git"
+    set -x
+    git clone --bare . "$repo_home/$repo_name.git"
     git remote add "$remote_name" "$repo_home/$repo_name.git"
+    git fetch origin
+    git branch --set-upstream-to="$remote_name/$branch_name" "$branch_name"
 else
     echo "Error: No valid action specified."
     usage
