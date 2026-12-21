@@ -29,8 +29,8 @@ while getopts "hi:u:r:" arg; do
         repo_name="$OPTARG"
         ;;
     r)
-      	remote_name="$OPTARG"
-      	;;
+        remote_name="$OPTARG"
+        ;;
     u)
         if [[ "$action" != "" ]] && [[ "$action" != "upload" ]]; then
             echo "Error: Only one action can be specified at a time."
