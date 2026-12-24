@@ -45,6 +45,7 @@ while (("$#")); do
   done
   if [[ -n "$found" ]]; then
     cp -R "$found/" ./"${REPO}${suffix}"
+    git -C ./"${REPO}${suffix}" pull
   else
     echo "Repo $REPO not exist"
   fi
