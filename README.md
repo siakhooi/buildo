@@ -44,8 +44,6 @@ source "/usr/lib/buildo/git-clone-completion.sh"
 - `buildo-git-fetch`
 - `buildo-github-release-latest-get`
 - `buildo-housekeep-by-age`
-- `buildo-jira-{issue,status}-get`
-- `buildo-jira-curl`
 - `buildo-message`
 - `buildo-prepare`
 - `buildo-proxy`
@@ -58,7 +56,6 @@ source "/usr/lib/buildo/git-clone-completion.sh"
 - `git-clone`
 - `git-clone-run`
 - `git-local-remote`
-- `my-jira`
 - `newman-collection`
 - `pip-purge-all`
 - `repo-copy`

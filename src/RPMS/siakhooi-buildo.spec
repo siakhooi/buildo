@@ -50,9 +50,6 @@ powertoys for builder
 %{_bindir}/buildo-pyenv
 %{_bindir}/buildo-upgrade
 %{_bindir}/buildo-version
-%{_bindir}/buildo-jira-curl
-%{_bindir}/buildo-jira-issue-get
-%{_bindir}/buildo-jira-status-get
 %{_bindir}/closeout
 %{_bindir}/docker-clean
 %{_bindir}/docker-images
@@ -60,7 +57,6 @@ powertoys for builder
 %{_bindir}/git-clone
 %{_bindir}/git-clone-run
 %{_bindir}/git-local-remote
-%{_bindir}/my-jira
 %{_bindir}/newman-collection
 %{_bindir}/pip-purge-all
 %{_bindir}/repo-copy
